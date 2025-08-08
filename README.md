@@ -96,8 +96,6 @@ When you’re **not ≥95% sure** of the requirement, **ask concise clarifying q
 * **Framer Motion:** purposeful, subtle (200–300ms). Respect `useReducedMotion`. Use `AnimatePresence` only when it improves clarity.
 * **Dark mode:** wrap app with `next-themes` `ThemeProvider` (`attribute="class"`, `defaultTheme="system"`). Test light & dark.
 
-Absolutely — here’s a drop-in section you can paste into your `copilot-instructions.md` (I’d place it right after **“4) UI, Motion, Icons, Theme”**). I also included two tiny bullets you can add to **House Rules** and **Quality Gates**.
-
 ---
 
 ## 4a) Tailwind & Responsiveness (Mobile-First)
